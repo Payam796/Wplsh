@@ -7,10 +7,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch NVIDIA DLSS / Frame Gen SDK
-        shell: cmd
-        run: call Get-NVIDIA-DLSS.cmd
-
       - name: Build
         shell: pwsh
         env:
